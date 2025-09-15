@@ -1,7 +1,5 @@
-# predict-to-protect
-Turning crash data into life-saving predictions for Chicago.
 
-Chicago Traffic Crash Analysis
+# Chicago Traffic Crash Analysis
 
 Predictive Modeling for Emergency Response Optimization
 
